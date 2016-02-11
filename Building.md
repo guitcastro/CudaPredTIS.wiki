@@ -24,8 +24,6 @@ Each binary flag is represented by the following code sequence:
 | True | 0001 |
 | False | 0010 |
 
-For each 64 characters in line a space must be placed, this is because those 64 binary number will be represented using an `unsigned long` with 8 bytes.  
-
 ### Dependencies
 
 1. [Cuda 7.5](https://developer.nvidia.com/cuda-downloads)
