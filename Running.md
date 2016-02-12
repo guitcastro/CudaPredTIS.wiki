@@ -38,7 +38,7 @@ The fold is divide by ten, but they are not multiple of ten, so the last folder 
 Those organisms are detailed in the table bellow.
 
 | organism | sequences per file | number of clusters |  number of clusters for the last file | 
-|:-:|:----:|:-:|:----:|:-:|
+|:-:|:-:|:-:|:-:|:-:|
 | _Rattus novergicus_ | 301 | 28 | 27
 | _Gallus gallus_ | 482 | 12 | 9
 | _Mus musculus_ | 5631 | 243 | 234 
