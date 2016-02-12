@@ -14,7 +14,9 @@ _/Developer/NVIDIA/CUDA-[CUDA-Version]_
          `export CUDA_HOME=/Developer/NVIDIA/CUDA-7-5`
 * For other dependencies the easiest way to install them is using [Homebrew](http://brew.sh/)
    1. First install homebrew using the following command:  
-        `/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`
+        ```
+       /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+       ```
    2. Then, install all the required formulas:
         * `brew install open-mpi`
 
