@@ -67,8 +67,5 @@ To run the k-modes sequencial, you should use the `kmodes` executable locale in 
 `/bin/kmodes input/gallus/cluster1 12`  
 Where the first argument is the input file, and the second is the number of clusters.
 
-
-To run the cuda k-modes, you should use the `cuda-kmodes` executable locale in the bin directory and the input locale in the `input` directory. Ex:  
-
 `/bin/cuda-kmodes input-cuda/gallus/cluster1 12`  
 Where the first argument is the input file, and the second is the number of clusters.
