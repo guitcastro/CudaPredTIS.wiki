@@ -30,7 +30,7 @@ _/Developer/NVIDIA/CUDA-[CUDA-Version]_
        ```
    2. Then, install all the required formulas:
         * `brew install open-mpi`
-        * `brew install clang-omp`
+        * `brew install clang-omp`  
 ### Compiling the code
 * After the all dependencies are installed , clone the repository. This may take several minutes, the repository is large due the size of the mRNA databases.  
          `git clone git@github.com:guitcastro/CudaPredTIS.git`
